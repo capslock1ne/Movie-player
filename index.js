@@ -227,7 +227,7 @@ document.addEventListener("DOMContentLoaded", () => {
       title: "The Gorilla",
       year: "1939",
       genre: "Adventure | Thriller | Drama",
-      img: "https://images.moviesanywhere.com/690ad58b27aa2deb84e6de128f702690/a524d93f-ca1b-45ef-9be4-647a5f7b22f9.jpg",
+      img: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbqEtzJAuy3XY3raYqXlvd3Q8EaL8VQKyFT1Cr_P4op0m_JYyPQdqIc4WxEwGCcGY9NHB9cQ",
       desc: "Horror-comedy.",
       trailer: "insideout2.mp4"
     },
@@ -238,7 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
       title: "The Ape Man",
       year: "1943",
       genre: "Adventure | Thriller | Drama",
-      img: "https://images.moviesanywhere.com/690ad58b27aa2deb84e6de128f702690/a524d93f-ca1b-45ef-9be4-647a5f7b22f9.jpg",
+      img: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbxuYQqcNbI4xyREt3WMc1bET7E0_b2aXGu-4cs6XMwZ6Rb76_Fu6XcHxgEtxzggrVBqdDgQ",
       desc: "Bela Lugosi horror.",
       trailer: "insideout2.mp4"
     },
@@ -258,31 +258,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
        {
       title: "Bluebeard",
-      year: "1963",
+      year: "1944",
       genre: "Adventure | Thriller | Drama",
-      img: "https://images.moviesanywhere.com/690ad58b27aa2deb84e6de128f702690/a524d93f-ca1b-45ef-9be4-647a5f7b22f9.jpg",
-      desc: "Audrey Hepburn/Cary Grant caper.",
+      img: "https://play-lh.googleusercontent.com/proxy/4IHh-FCllyx82lBGpKOhpGuFToHcwx2TozZlld0m8glPsxp0vxmy3lwKKBjIGg4JA65WKSzeYdzSDDm41OD_DwT_LpD5dY_broc0l6mrej4Wsmela7kUyR07CpADt4jRi3-XBlOV7FDWEsBxkFLeVfz_cqshsf4oIy3JNw=w240-h480-rw",
+      desc: "John Carradine thriller.",
       trailer: "insideout2.mp4"
     },
 
 
 
        {
-      title: "Charade",
-      year: "1963",
+      title: "Attack of the Giant Leeches",
+      year: "1959",
       genre: "Adventure | Thriller | Drama",
-      img: "https://images.moviesanywhere.com/690ad58b27aa2deb84e6de128f702690/a524d93f-ca1b-45ef-9be4-647a5f7b22f9.jpg",
-      desc: "Audrey Hepburn/Cary Grant caper.",
+      img: "https://upload.wikimedia.org/wikipedia/en/9/99/Giantleeches.jpg",
+      desc: "Drive‑in horror.",
       trailer: "insideout2.mp4"
     },
 
 
        {
-      title: "Charade",
-      year: "1963",
+      title: "The Killer Shrews",
+      year: "1959",
       genre: "Adventure | Thriller | Drama",
-      img: "https://images.moviesanywhere.com/690ad58b27aa2deb84e6de128f702690/a524d93f-ca1b-45ef-9be4-647a5f7b22f9.jpg",
-      desc: "Audrey Hepburn/Cary Grant caper.",
+      img: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6Jn1m8uROitnPx63L4zIwW_ttRamJGJhlUnDS8iCFu4SghiBDSL8p5zCHMW0q_WBULimM",
+      desc: "Creature feature.",
       trailer: "insideout2.mp4"
     },
 
