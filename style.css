@@ -52,12 +52,11 @@ body {
   width: 100%;
   max-width: 1300px;
   background-color: transparent;
-  border-radius: 20px;
   padding: 24px;
-  border: 2px solid rgb(243, 243, 243);
+  border: none;
   height: auto;
   margin: 150px auto 60px auto; 
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  
 }
 
 .widget-title{
@@ -104,7 +103,14 @@ body {
 }
 
 .movie-info {
+   
   padding: 5px;
+}
+
+.movie-info .runtime{
+  flex-direction: column;
+  margin-top: -15px;
+  margin-left: 60px;
 }
 
 .movie-info h4{
@@ -116,12 +122,15 @@ body {
 
 .movie-info h6{
   font-weight: 200;
+  flex-direction: column;
   margin-bottom: 0.5rem;
 }
 
 .movie-info span{
   font-size: 0.8rem;
-  margin-top: 25px;
+  flex-direction: column;
+  margin-left: -70px;
+  
 }
 .movie-buttons {
   display: flex;
