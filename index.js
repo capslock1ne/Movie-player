@@ -10,7 +10,34 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalDesc = modal.querySelector(".modal-info p");
   const modalVideo = modal.querySelector("video");
 
-  // === MOVIES ===
+  // === ABOUT & COMMENT MODALS ===
+  const aboutModal = document.getElementById("aboutModal");
+  const commentModal = document.getElementById("commentModal");
+  const closeAbout = document.getElementById("closeAbout");
+  const closeComment = document.getElementById("closeComment");
+
+  function openAboutModal(item) {
+    aboutModal.classList.add("active");
+    document.getElementById("aboutTitle").textContent = item.title;
+    document.getElementById("aboutGenre").textContent = item.genre;
+    document.getElementById("aboutDesc").textContent = item.desc;
+  }
+
+  function openCommentModal(item) {
+    commentModal.classList.add("active");
+    document.getElementById("commentTitle").textContent = `${item.title} — Comments`;
+  }
+
+  closeAbout.addEventListener("click", () => aboutModal.classList.remove("active"));
+  closeComment.addEventListener("click", () => commentModal.classList.remove("active"));
+
+  [aboutModal, commentModal].forEach(modalEl => {
+    modalEl.addEventListener("click", e => {
+      if (e.target === modalEl) modalEl.classList.remove("active");
+    });
+  });
+
+   // === MOVIES ===
   const movies = [
     {
       title: "Night of the Living Dead",
@@ -1620,7 +1647,7 @@ document.addEventListener("DOMContentLoaded", () => {
     
   ];
 
-
+  // === RENDER FUNCTION ===
   function renderItems(container, data, limit) {
     container.innerHTML = "";
     const visible = data.slice(0, limit);
@@ -1635,10 +1662,9 @@ document.addEventListener("DOMContentLoaded", () => {
         <img src="${item.img}" alt="${item.title}">
         <div class="movie-info">
           <h4>${item.title}</h4>
-          <h6>${item.genre || ""}</h6>  
-          <span >${item.year}</span>    • 
-          <h6 class="runtime" >${item.runtime}</h6> 
-          
+          <h6>${item.genre || ""}</h6>
+          <span>${item.year}</span> • 
+          <h6 class="runtime">${item.runtime || ""}</h6> 
         </div>
       `;
 
@@ -1657,21 +1683,16 @@ document.addEventListener("DOMContentLoaded", () => {
       const commentBtn = controls.querySelector(".comment-btn");
 
       watchBtn.addEventListener("click", () => openModal(item));
-      aboutBtn.addEventListener("click", () => alert(item.desc));
-      commentBtn.addEventListener("click", () => alert("Comments feature coming soon!"));
+      aboutBtn.addEventListener("click", () => openAboutModal(item));
+      commentBtn.addEventListener("click", () => openCommentModal(item));
 
       wrapper.appendChild(card);
       wrapper.appendChild(controls);
       container.appendChild(wrapper);
     });
-
-    
-    const widget = container.closest(".widget-container");
-    widget.style.maxHeight = widget.scrollHeight + "px";
-
   }
 
-  // === MODAL ===
+  // === MOVIE MODAL ===
   function openModal(item) {
     modal.classList.add("active");
     modalTitle.textContent = item.title;
@@ -1692,14 +1713,14 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-
+  // === INITIAL DISPLAY ===
   let moviesToShow = 10;
   let tvToShow = 10;
 
   renderItems(movieGridMovies, movies, moviesToShow);
   renderItems(movieGridTv, tvshows, tvToShow);
 
-
+  // === LOAD MORE BUTTONS ===
   loadMoreMovies.addEventListener("click", () => {
     moviesToShow += 3;
     renderItems(movieGridMovies, movies, moviesToShow);
